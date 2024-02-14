@@ -18,3 +18,23 @@ Although the sunflower looks nice, it can't be dragged as a single object:
 <img width="268" alt="image" src="https://github.com/anthonyanjorin/blockly/assets/6302793/dfdf178a-929d-4561-b2a1-8b261a10e88e">
 
 How can we fix this?
+
+# My Easy World
+
+## What you're to achieve
+Edit `1: my easy world` to create a row of sunflowers that looks like this:
+
+<img width="272" alt="image" src="https://github.com/anthonyanjorin/blockly/assets/6302793/5c2ff14c-7171-4da8-8f7a-85b73755f6f9">
+
+Correct the sunflower shape type so the row of sunflowers now looks like this:
+
+<img width="271" alt="image" src="https://github.com/anthonyanjorin/blockly/assets/6302793/e85b1c65-48f0-4a8b-8247-c2c080a304dd">
+
+## What you're to learn:
+* How to create and use your own shapes by defining *types*
+* How to create multiple shapes (just like blocks)
+* Understand that you can now drag sunflower *objects* around without separating their petals.
+* Understand that changing the common type of multiple objects changes all of them consistently.
+
+## Teaser for the next task
+A sunflower is not a complete sunflower plant...
