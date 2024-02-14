@@ -45,4 +45,5 @@ Edit `2: my flower world` until you obtain roughly the following:
 <img width="271" alt="image" src="https://github.com/anthonyanjorin/blockly/assets/6302793/0060e3ba-2570-4e2a-9454-c5b35caa7fd3">
 
 ## What you're to learn
-* 
+* Using simpler types as part of other more complex types (composition)
+* Reusing the same type in different types
