@@ -50,3 +50,20 @@ Edit `2: my flower world` until you obtain roughly the following:
 
 ## Teaser for the next task
 What's with that strange `sticky` attribute? And `movable`?  What can we do with these attributes?
+
+# My Paint World
+
+## What you're to achieve
+Edit `3: my paint world` until you have three *pens* that can be used to draw pictures such as below:
+
+<img width="574" alt="image" src="https://github.com/anthonyanjorin/blockly/assets/6302793/6dfd5083-cd3a-43e9-822e-df45bd58f19e">
+
+You can now combine the previous world with the rainbow pen so the following picture can be drawn:
+
+<img width="533" alt="image" src="https://github.com/anthonyanjorin/blockly/assets/6302793/15831add-59bf-4602-873f-7dcb28c5a651">
+
+## What you're to learn
+* Understand how `sticky/non sticky` affects the runtime behaviour of blocks (and the shapes they're in).
+* Understand how `movable/fixed` affects the runtime behaviour of blocks.  Why does `fixed` and `sticky` still make sense?
+* Understand that some attributes (`movable`) of an object can be ignored/overridden when it is part of an aggregate.
+  
