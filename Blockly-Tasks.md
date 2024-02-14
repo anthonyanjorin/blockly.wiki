@@ -5,9 +5,9 @@ Edit `0: my simple world` to create a sunflower that looks like this:
 
 <img width="170" alt="image" src="https://github.com/anthonyanjorin/blockly/assets/6302793/88ff66ed-9aa2-4f14-8f68-6a9b6845186d">
 
-## What you're to learn:
+## What you're to learn
 * How to create blocks in the world
-* Get used to using the editor (moving around, `ctrl+space`, pressing the yellow bulb for intentions)
+* Get used to using the editor (moving around, `ctrl+space`, pressing the yellow bulb for intentions, `ctrl+z`)
 * How to *execute* the program via an intention
 * Understand all the attributes of a block
 * Understand the coordinate system of the world (... blocks down, ... blocks right)
@@ -30,7 +30,7 @@ Correct the sunflower shape type so the row of sunflowers now looks like this:
 
 <img width="271" alt="image" src="https://github.com/anthonyanjorin/blockly/assets/6302793/e85b1c65-48f0-4a8b-8247-c2c080a304dd">
 
-## What you're to learn:
+## What you're to learn
 * How to create and use your own shapes by defining *types*
 * How to create multiple shapes (just like blocks)
 * Understand that you can now drag sunflower *objects* around without separating their petals.
@@ -38,3 +38,11 @@ Correct the sunflower shape type so the row of sunflowers now looks like this:
 
 ## Teaser for the next task
 A sunflower is not a complete sunflower plant...
+
+# My Flower World
+Edit `2: my flower world` until you obtain roughly the following:
+
+<img width="271" alt="image" src="https://github.com/anthonyanjorin/blockly/assets/6302793/0060e3ba-2570-4e2a-9454-c5b35caa7fd3">
+
+## What you're to learn
+* 
