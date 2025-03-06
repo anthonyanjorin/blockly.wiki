@@ -47,6 +47,7 @@ Edit `2: my flower world` until you obtain roughly the following:
 ## What you're to learn
 * Using simpler types as part of other more complex types (composition)
 * Reusing the same type in different types
+* Understand how imports work
 
 ## Teaser for the next task
 What's with that strange `sticky` attribute? And `movable`?  What can we do with these attributes?
