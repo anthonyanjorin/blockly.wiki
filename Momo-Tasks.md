@@ -27,3 +27,14 @@
 # Create your own patterns
 
 * Analogously to `AnyTeacher`, complete the patterns for `AnySubject` and `AnyClass`.  Run the pattern matcher and check the results.  Do they make sense for you?
+
+# Understanding links in patterns
+
+* Open `1: Simple patterns` and take a look at `AllSubjectsOfAClass`.  Try to understand what the pattern matches for.  Take a look at the visualisation, then at the pattern in the editor.  Note how the objects in the pattern are connected via links.  Run the pattern matcher and click on the matched elements to inspect the respective parts of the timetable.
+
+* Try to complete `AllTeachersOfAClass` so it matches all teachers of a class.  It should be very similar to `AllSubjectsOfAClass`.
+
+* Something is wrong with `MoreThanOneClassSharingSameTeacher`...  Can you fix it?  Hint: The classes should _share_ the same teacher.
+
+* Something is also wrong with `SameDaySameBlockSameTeacherDifferentClass`.  Can you fix it?  Hint: You want the pattern to match for the same time slots, e.g., both taking up the first block of the same day.  
+
