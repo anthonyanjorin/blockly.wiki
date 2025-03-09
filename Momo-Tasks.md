@@ -38,3 +38,13 @@
 
 * Something is also wrong with `SameDaySameBlockSameTeacherDifferentClass`.  Can you fix it?  Hint: You want the pattern to match for the same time slots, e.g., both taking up the first block of the same day.  
 
+# More challenging patterns
+
+* Take a look at `2: Intermediate patterns` and try to understand `SubjectTaughtByMoreThanOneTeacher`.  Take it for a spin and check the results.
+
+* Now try to complete `TeacherForMoreThanOneSubject`.  Hint:  it should be quite similar to `SubjectTaughtByMoreThanOneTeacher`.
+
+* `SubjectManyTimesADay` is supposed to match for subjects that appear multiple times on the same day.  Can you fix it?  Hint: you might have to add another `Slot`...
+
+* `EnoughOfASubject` is supposed to match for subjects that appear on at least two different days _for the same class_.  Can you fix it?  Hint: You might have to add a specific week plan to stop the day plans from matching for different classes. 
+
