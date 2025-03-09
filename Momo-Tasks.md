@@ -46,5 +46,45 @@
 
 * `SubjectManyTimesADay` is supposed to match for subjects that appear multiple times on the same day.  Can you fix it?  Hint: you might have to add another `Slot`...
 
-* `EnoughOfASubject` is supposed to match for subjects that appear on at least two different days _for the same class_.  Can you fix it?  Hint: You might have to add a specific week plan to stop the day plans from matching for different classes. 
+* `EnoughOfASubject` is supposed to match for subjects that appear on at least two different days _for the same class_.  Can you fix it?  Hint: You might have to add a specific week plan to stop the day plans from matching for different classes.
+
+# Negative patterns
+
+* Open `3: Negation` and inspect the pattern `SubjectTaughtByOnlyOneTeacher`:
+  
+  <img width="245" alt="image" src="https://github.com/user-attachments/assets/a9538acd-a739-4a52-9226-70278597641a" />
+
+* It has a so-called "negative" object: all other objects and links only match if the negative objects and links _cannot_ be matched.  Run the pattern matcher for this pattern and try to understand all matches.
+
+* The pattern `RedundantTeacher` should only match for teachers that do not teach anything (have no "offerings").  Can you fix it by adding a negative object?
+
+* The pattern `MissingTeacher` should match for all subjects for which there is no teacher (i.e., no offering).  Can you specify the pattern as required?
+
+# Really challenging patterns
+
+* Open `4: Advanced patterns` and take a look at `ClassWithMoreThanOneTeacherForSameSubject`:
+  
+  <img width="570" alt="image" src="https://github.com/user-attachments/assets/16dcebb4-b22d-4ac7-8ea8-c44574596978" />
+
+* It uses a generic link `child<*>`.  This matches for any parent-child (contains) relationship regardless of the actual type of the link. The `<1>` vs. `<*>` forms of the link match for direct children and any transitive child (so grand children, great-grand children, etc.), respectively.
+
+* In this particular pattern, it is used to ignore specific day plans, i.e., two slots are to be matched irrespective of if they're in the same day plan or not.
+
+* Run the pattern matcher for this pattern and try to understand the results.
+
+* Take a look at the pattern `BoredStudents`.  Similarly to `ClassWithMoreThanOneTeacherForSameSubject`, it uses a generic link `sibling1>`.  This link matches for two elements, which are side by side in the containing collection of their common parent. There are multiple variants:  `sibling1>` for a direct sibling to the right, `sibling<1` for a direct sibling to the left, `*` versions of these links for arbitrarily many hops left and right, and `<..>` for sibling(s) in _either_ direction:
+  
+  <img width="332" alt="image" src="https://github.com/user-attachments/assets/318f36f1-313e-4495-ae33-af455a60376f" />
+
+* Take the pattern for a spin and try to understand what it matches for.
+
+* The pattern `OverworkedTeacher` is supposed to match for teachers that teach for two consecutive slots without a break.  It seems to have lost all its links though; can you fix it?  Hint:  you'll need a `sibling1>` link for this.
+
+* The pattern `ClassWithUntaughtSubject` should match for all classes that do not have a particular subject in their time plan.  Can you fix it?  Hint: you'll need a `child<*>` link for this.
+
+* The pattern `SubjectOnTwoConsecutiveDays` should match for all subjects that are held on two consecutive days, e.g., Maths on Monday and Tuesday.  Can you fix it?
+
+
+
+
 
